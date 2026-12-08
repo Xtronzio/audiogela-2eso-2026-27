@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "m001",
+    "t": 0,
+    "es": {
+      "q": "Clasifica: Agua destilada que solo contiene H₂O.",
+      "a": [
+        "Sustancia pura",
+        "Mezcla homogénea",
+        "Mezcla heterogénea"
+      ],
+      "f": "Contiene una única sustancia."
+    },
+    "eu": {
+      "q": "Sailkatu: H₂O bakarrik duen ur destilatua.",
+      "a": [
+        "Substantzia purua",
+        "Nahaste homogeneoa",
+        "Nahaste heterogeneoa"
+      ],
+      "f": "Substantzia bakarra dauka."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m002",
+    "t": 0,
+    "es": {
+      "q": "Clasifica: Agua con azúcar totalmente disuelta.",
+      "a": [
+        "Sustancia pura",
+        "Mezcla homogénea",
+        "Mezcla heterogénea"
+      ],
+      "f": "Los componentes están distribuidos uniformemente."
+    },
+    "eu": {
+      "q": "Sailkatu: Azukrea guztiz disolbatuta duen ura.",
+      "a": [
+        "Substantzia purua",
+        "Nahaste homogeneoa",
+        "Nahaste heterogeneoa"
+      ],
+      "f": "Osagaiak uniformeki banatuta daude."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m003",
+    "t": 0,
+    "es": {
+      "q": "Clasifica: Agua con aceite en dos capas.",
+      "a": [
+        "Sustancia pura",
+        "Mezcla homogénea",
+        "Mezcla heterogénea"
+      ],
+      "f": "Hay dos fases líquidas diferenciadas."
+    },
+    "eu": {
+      "q": "Sailkatu: Ura eta olioa bi geruzatan.",
+      "a": [
+        "Substantzia purua",
+        "Nahaste homogeneoa",
+        "Nahaste heterogeneoa"
+      ],
+      "f": "Bi fase likido bereizten dira."
+    },
+    "c": 2,
+    "diagram": null
+  },
+  {
+    "id": "m004",
+    "t": 0,
+    "es": {
+      "q": "Clasifica: Una pieza de oro puro.",
+      "a": [
+        "Sustancia pura",
+        "Mezcla homogénea",
+        "Mezcla heterogénea"
+      ],
+      "f": "Solo contiene el elemento Au."
+    },
+    "eu": {
+      "q": "Sailkatu: Urre puruzko pieza bat.",
+      "a": [
+        "Substantzia purua",
+        "Nahaste homogeneoa",
+        "Nahaste heterogeneoa"
+      ],
+      "f": "Au elementua bakarrik dauka."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m005",
+    "t": 0,
+    "es": {
+      "q": "Clasifica: Una ensalada de tomate y lechuga.",
+      "a": [
+        "Sustancia pura",
+        "Mezcla homogénea",
+        "Mezcla heterogénea"
+      ],
+      "f": "Sus componentes son distinguibles."
+    },
+    "eu": {
+      "q": "Sailkatu: Tomate eta letxugazko entsalada.",
+      "a": [
+        "Substantzia purua",
+        "Nahaste homogeneoa",
+        "Nahaste heterogeneoa"
+      ],
+      "f": "Osagaiak bereizten dira."
+    },
+    "c": 2,
+    "diagram": null
+  },
+  {
+    "id": "m006",
+    "t": 0,
+    "es": {
+      "q": "Clasifica: Aire limpio y sin polvo.",
+      "a": [
+        "Sustancia pura",
+        "Mezcla homogénea",
+        "Mezcla heterogénea"
+      ],
+      "f": "Contiene varios gases mezclados uniformemente."
+    },
+    "eu": {
+      "q": "Sailkatu: Hautsik gabeko aire garbia.",
+      "a": [
+        "Substantzia purua",
+        "Nahaste homogeneoa",
+        "Nahaste heterogeneoa"
+      ],
+      "f": "Hainbat gas ditu uniformeki nahastuta."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m007",
+    "t": 0,
+    "es": {
+      "q": "Clasifica: Oxígeno puro, O₂.",
+      "a": [
+        "Sustancia pura",
+        "Mezcla homogénea",
+        "Mezcla heterogénea"
+      ],
+      "f": "Tener dos átomos por molécula no implica tener dos sustancias."
+    },
+    "eu": {
+      "q": "Sailkatu: Oxigeno purua, O₂.",
+      "a": [
+        "Substantzia purua",
+        "Nahaste homogeneoa",
+        "Nahaste heterogeneoa"
+      ],
+      "f": "Molekula bakoitzak bi atomo izateak ez du esan nahi bi substantzia daudenik."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m008",
+    "t": 0,
+    "es": {
+      "q": "Clasifica: Leche: parece uniforme, pero tiene gotitas de grasa dispersas.",
+      "a": [
+        "Sustancia pura",
+        "Mezcla homogénea",
+        "Mezcla heterogénea"
+      ],
+      "f": "Es un coloide: heterogéneo aunque parezca uniforme."
+    },
+    "eu": {
+      "q": "Sailkatu: Esnea: uniformea dirudi, baina gantz-tantak ditu sakabanatuta.",
+      "a": [
+        "Substantzia purua",
+        "Nahaste homogeneoa",
+        "Nahaste heterogeneoa"
+      ],
+      "f": "Koloidea da: heterogeneoa, nahiz eta uniformea iruditu."
+    },
+    "c": 2,
+    "diagram": null
+  },
+  {
+    "id": "m009",
+    "t": 0,
+    "es": {
+      "q": "Clasifica: Una aleación homogénea de cobre y estaño.",
+      "a": [
+        "Sustancia pura",
+        "Mezcla homogénea",
+        "Mezcla heterogénea"
+      ],
+      "f": "El bronce es una mezcla sólida; no una sustancia pura."
+    },
+    "eu": {
+      "q": "Sailkatu: Kobrearen eta eztainuaren aleazio homogeneoa.",
+      "a": [
+        "Substantzia purua",
+        "Nahaste homogeneoa",
+        "Nahaste heterogeneoa"
+      ],
+      "f": "Brontzea nahaste solidoa da; ez da substantzia purua."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m010",
+    "t": 0,
+    "es": {
+      "q": "Clasifica: Agua con arena depositada en el fondo.",
+      "a": [
+        "Sustancia pura",
+        "Mezcla homogénea",
+        "Mezcla heterogénea"
+      ],
+      "f": "La arena no se ha disuelto."
+    },
+    "eu": {
+      "q": "Sailkatu: Hondoan harea duen ura.",
+      "a": [
+        "Substantzia purua",
+        "Nahaste homogeneoa",
+        "Nahaste heterogeneoa"
+      ],
+      "f": "Harea ez da disolbatu."
+    },
+    "c": 2,
+    "diagram": null
+  },
+  {
+    "id": "m011",
+    "t": 0,
+    "es": {
+      "q": "Clasifica: Dióxido de carbono puro, CO₂.",
+      "a": [
+        "Sustancia pura",
+        "Mezcla homogénea",
+        "Mezcla heterogénea"
+      ],
+      "f": "Es una sola sustancia: un compuesto."
+    },
+    "eu": {
+      "q": "Sailkatu: Karbono dioxido purua, CO₂.",
+      "a": [
+        "Substantzia purua",
+        "Nahaste homogeneoa",
+        "Nahaste heterogeneoa"
+      ],
+      "f": "Substantzia bakarra da: konposatu bat."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m012",
+    "t": 0,
+    "es": {
+      "q": "Clasifica: Agua con sal totalmente disuelta.",
+      "a": [
+        "Sustancia pura",
+        "Mezcla homogénea",
+        "Mezcla heterogénea"
+      ],
+      "f": "Que no se vea la sal no significa que haya desaparecido."
+    },
+    "eu": {
+      "q": "Sailkatu: Gatza guztiz disolbatuta duen ura.",
+      "a": [
+        "Substantzia purua",
+        "Nahaste homogeneoa",
+        "Nahaste heterogeneoa"
+      ],
+      "f": "Gatza ez ikusteak ez du esan nahi desagertu denik."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m013",
+    "t": 1,
+    "es": {
+      "q": "¿Cómo clasificas O₂?",
+      "a": [
+        "Sustancia simple",
+        "Compuesto",
+        "Mezcla"
+      ],
+      "f": "Solo hay un elemento: oxígeno."
+    },
+    "eu": {
+      "q": "Nola sailkatzen duzu O₂?",
+      "a": [
+        "Substantzia bakuna",
+        "Konposatua",
+        "Nahastea"
+      ],
+      "f": "Elementu bakarra dago: oxigenoa."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m014",
+    "t": 1,
+    "es": {
+      "q": "¿Cómo clasificas H₂O?",
+      "a": [
+        "Sustancia simple",
+        "Compuesto",
+        "Mezcla"
+      ],
+      "f": "Hay hidrógeno y oxígeno unidos químicamente."
+    },
+    "eu": {
+      "q": "Nola sailkatzen duzu H₂O?",
+      "a": [
+        "Substantzia bakuna",
+        "Konposatua",
+        "Nahastea"
+      ],
+      "f": "Hidrogenoa eta oxigenoa kimikoki elkartuta daude."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m015",
+    "t": 1,
+    "es": {
+      "q": "¿Cómo clasificas Au?",
+      "a": [
+        "Sustancia simple",
+        "Compuesto",
+        "Mezcla"
+      ],
+      "f": "Au es el símbolo del oro."
+    },
+    "eu": {
+      "q": "Nola sailkatzen duzu Au?",
+      "a": [
+        "Substantzia bakuna",
+        "Konposatua",
+        "Nahastea"
+      ],
+      "f": "Au urrearen ikurra da."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m016",
+    "t": 1,
+    "es": {
+      "q": "¿Cómo clasificas CO₂?",
+      "a": [
+        "Sustancia simple",
+        "Compuesto",
+        "Mezcla"
+      ],
+      "f": "Contiene carbono y oxígeno en proporción fija."
+    },
+    "eu": {
+      "q": "Nola sailkatzen duzu CO₂?",
+      "a": [
+        "Substantzia bakuna",
+        "Konposatua",
+        "Nahastea"
+      ],
+      "f": "Karbonoa eta oxigenoa proportzio finkoan ditu."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m017",
+    "t": 1,
+    "es": {
+      "q": "¿Cómo clasificas Ag?",
+      "a": [
+        "Sustancia simple",
+        "Compuesto",
+        "Mezcla"
+      ],
+      "f": "Ag representa la plata."
+    },
+    "eu": {
+      "q": "Nola sailkatzen duzu Ag?",
+      "a": [
+        "Substantzia bakuna",
+        "Konposatua",
+        "Nahastea"
+      ],
+      "f": "Ag zilarraren ikurra da."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m018",
+    "t": 1,
+    "es": {
+      "q": "¿Cómo clasificas Agua y alcohol mezclados?",
+      "a": [
+        "Sustancia simple",
+        "Compuesto",
+        "Mezcla"
+      ],
+      "f": "Son dos sustancias que conservan su identidad."
+    },
+    "eu": {
+      "q": "Nola sailkatzen duzu Ura eta alkohola nahastuta?",
+      "a": [
+        "Substantzia bakuna",
+        "Konposatua",
+        "Nahastea"
+      ],
+      "f": "Bi substantziek beren izaera mantentzen dute."
+    },
+    "c": 2,
+    "diagram": null
+  },
+  {
+    "id": "m019",
+    "t": 1,
+    "es": {
+      "q": "¿Cómo clasificas Fe?",
+      "a": [
+        "Sustancia simple",
+        "Compuesto",
+        "Mezcla"
+      ],
+      "f": "Fe es hierro, un elemento metálico."
+    },
+    "eu": {
+      "q": "Nola sailkatzen duzu Fe?",
+      "a": [
+        "Substantzia bakuna",
+        "Konposatua",
+        "Nahastea"
+      ],
+      "f": "Fe burdina da, elementu metalikoa."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m020",
+    "t": 1,
+    "es": {
+      "q": "¿Cómo clasificas NaCl puro?",
+      "a": [
+        "Sustancia simple",
+        "Compuesto",
+        "Mezcla"
+      ],
+      "f": "El cloruro de sodio contiene dos elementos."
+    },
+    "eu": {
+      "q": "Nola sailkatzen duzu NaCl purua?",
+      "a": [
+        "Substantzia bakuna",
+        "Konposatua",
+        "Nahastea"
+      ],
+      "f": "Sodio kloruroak bi elementu ditu."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m021",
+    "t": 1,
+    "es": {
+      "q": "Interpreta el modelo de partículas.",
+      "a": [
+        "Sustancia simple",
+        "Compuesto",
+        "Mezcla"
+      ],
+      "f": "Átomos de un único elemento."
+    },
+    "eu": {
+      "q": "Interpretatu partikulen eredua.",
+      "a": [
+        "Substantzia bakuna",
+        "Konposatua",
+        "Nahastea"
+      ],
+      "f": "Elementu bakar baten atomoak."
+    },
+    "c": 0,
+    "diagram": 0
+  },
+  {
+    "id": "m022",
+    "t": 1,
+    "es": {
+      "q": "Interpreta el modelo de partículas.",
+      "a": [
+        "Sustancia simple",
+        "Compuesto",
+        "Mezcla"
+      ],
+      "f": "Todos los grupos son iguales y tienen dos elementos."
+    },
+    "eu": {
+      "q": "Interpretatu partikulen eredua.",
+      "a": [
+        "Substantzia bakuna",
+        "Konposatua",
+        "Nahastea"
+      ],
+      "f": "Talde guztiak berdinak dira eta bi elementu dituzte."
+    },
+    "c": 1,
+    "diagram": 1
+  },
+  {
+    "id": "m023",
+    "t": 1,
+    "es": {
+      "q": "Interpreta el modelo de partículas.",
+      "a": [
+        "Sustancia simple",
+        "Compuesto",
+        "Mezcla"
+      ],
+      "f": "Dos elementos están mezclados sin enlazarse entre sí."
+    },
+    "eu": {
+      "q": "Interpretatu partikulen eredua.",
+      "a": [
+        "Substantzia bakuna",
+        "Konposatua",
+        "Nahastea"
+      ],
+      "f": "Bi elementu nahastuta daude, elkarri lotu gabe."
+    },
+    "c": 2,
+    "diagram": 2
+  },
+  {
+    "id": "m024",
+    "t": 1,
+    "es": {
+      "q": "Interpreta el modelo de partículas.",
+      "a": [
+        "Sustancia simple",
+        "Compuesto",
+        "Mezcla"
+      ],
+      "f": "Cada pareja contiene átomos del mismo elemento."
+    },
+    "eu": {
+      "q": "Interpretatu partikulen eredua.",
+      "a": [
+        "Substantzia bakuna",
+        "Konposatua",
+        "Nahastea"
+      ],
+      "f": "Bikote bakoitzak elementu bereko atomoak ditu."
+    },
+    "c": 0,
+    "diagram": 3
+  },
+  {
+    "id": "m025",
+    "t": 2,
+    "es": {
+      "q": "Recuperar arena insoluble de agua: ¿qué método eliges?",
+      "a": [
+        "Filtración",
+        "Decantación",
+        "Destilación",
+        "Evaporación",
+        "Separación magnética",
+        "Tamizado"
+      ],
+      "f": "El filtro retiene la arena, mientras pasa el agua."
+    },
+    "eu": {
+      "q": "Uretan disolbatzen ez den harea berreskuratu: zein metodo aukeratuko duzu?",
+      "a": [
+        "Iragazpena",
+        "Dekantazioa",
+        "Destilazioa",
+        "Lurrunketa",
+        "Bereizketa magnetikoa",
+        "Baheketa"
+      ],
+      "f": "Iragazkiak harea atxikitzen du, eta ura igarotzen da."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m026",
+    "t": 2,
+    "es": {
+      "q": "Separar aceite y agua en dos capas: ¿qué método eliges?",
+      "a": [
+        "Filtración",
+        "Decantación",
+        "Destilación",
+        "Evaporación",
+        "Separación magnética",
+        "Tamizado"
+      ],
+      "f": "Son líquidos inmiscibles de distinta densidad."
+    },
+    "eu": {
+      "q": "Olioa eta ura bi geruzatan bereizi: zein metodo aukeratuko duzu?",
+      "a": [
+        "Iragazpena",
+        "Dekantazioa",
+        "Destilazioa",
+        "Lurrunketa",
+        "Bereizketa magnetikoa",
+        "Baheketa"
+      ],
+      "f": "Dentsitate desberdineko likido nahastezinak dira."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m027",
+    "t": 2,
+    "es": {
+      "q": "Recuperar agua líquida a partir de agua salada: ¿qué método eliges?",
+      "a": [
+        "Filtración",
+        "Decantación",
+        "Destilación",
+        "Evaporación",
+        "Separación magnética",
+        "Tamizado"
+      ],
+      "f": "Se evapora agua y se condensa para recogerla."
+    },
+    "eu": {
+      "q": "Ur gazitik ur likidoa berreskuratu: zein metodo aukeratuko duzu?",
+      "a": [
+        "Iragazpena",
+        "Dekantazioa",
+        "Destilazioa",
+        "Lurrunketa",
+        "Bereizketa magnetikoa",
+        "Baheketa"
+      ],
+      "f": "Ura lurrundu eta kondentsatu egiten da biltzeko."
+    },
+    "c": 2,
+    "diagram": null
+  },
+  {
+    "id": "m028",
+    "t": 2,
+    "es": {
+      "q": "Obtener sal de agua salada, sin recoger el agua: ¿qué método eliges?",
+      "a": [
+        "Filtración",
+        "Decantación",
+        "Destilación",
+        "Evaporación",
+        "Separación magnética",
+        "Tamizado"
+      ],
+      "f": "Al retirarse el agua, queda la sal."
+    },
+    "eu": {
+      "q": "Ur gazitik gatza lortu, ura bildu gabe: zein metodo aukeratuko duzu?",
+      "a": [
+        "Iragazpena",
+        "Dekantazioa",
+        "Destilazioa",
+        "Lurrunketa",
+        "Bereizketa magnetikoa",
+        "Baheketa"
+      ],
+      "f": "Ura joatean, gatza geratzen da."
+    },
+    "c": 3,
+    "diagram": null
+  },
+  {
+    "id": "m029",
+    "t": 2,
+    "es": {
+      "q": "Separar limaduras de hierro de arena seca: ¿qué método eliges?",
+      "a": [
+        "Filtración",
+        "Decantación",
+        "Destilación",
+        "Evaporación",
+        "Separación magnética",
+        "Tamizado"
+      ],
+      "f": "El imán atrae el hierro."
+    },
+    "eu": {
+      "q": "Burdin-txirbilak harea lehorretik bereizi: zein metodo aukeratuko duzu?",
+      "a": [
+        "Iragazpena",
+        "Dekantazioa",
+        "Destilazioa",
+        "Lurrunketa",
+        "Bereizketa magnetikoa",
+        "Baheketa"
+      ],
+      "f": "Imanak burdina erakartzen du."
+    },
+    "c": 4,
+    "diagram": null
+  },
+  {
+    "id": "m030",
+    "t": 2,
+    "es": {
+      "q": "Separar grava y arena seca: ¿qué método eliges?",
+      "a": [
+        "Filtración",
+        "Decantación",
+        "Destilación",
+        "Evaporación",
+        "Separación magnética",
+        "Tamizado"
+      ],
+      "f": "Se aprovecha el diferente tamaño de los granos."
+    },
+    "eu": {
+      "q": "Legarra eta harea lehorra bereizi: zein metodo aukeratuko duzu?",
+      "a": [
+        "Iragazpena",
+        "Dekantazioa",
+        "Destilazioa",
+        "Lurrunketa",
+        "Bereizketa magnetikoa",
+        "Baheketa"
+      ],
+      "f": "Aleen tamaina desberdina baliatzen da."
+    },
+    "c": 5,
+    "diagram": null
+  },
+  {
+    "id": "m031",
+    "t": 2,
+    "es": {
+      "q": "Separar una mezcla de agua y alcohol: ¿qué método eliges?",
+      "a": [
+        "Filtración",
+        "Decantación",
+        "Destilación",
+        "Evaporación",
+        "Separación magnética",
+        "Tamizado"
+      ],
+      "f": "Se aprovechan sus diferentes volatilidades."
+    },
+    "eu": {
+      "q": "Uraren eta alkoholaren nahastea bereizi: zein metodo aukeratuko duzu?",
+      "a": [
+        "Iragazpena",
+        "Dekantazioa",
+        "Destilazioa",
+        "Lurrunketa",
+        "Bereizketa magnetikoa",
+        "Baheketa"
+      ],
+      "f": "Hegakortasun desberdinak baliatzen dira."
+    },
+    "c": 2,
+    "diagram": null
+  },
+  {
+    "id": "m032",
+    "t": 2,
+    "es": {
+      "q": "Retener serrín mezclado con agua: ¿qué método eliges?",
+      "a": [
+        "Filtración",
+        "Decantación",
+        "Destilación",
+        "Evaporación",
+        "Separación magnética",
+        "Tamizado"
+      ],
+      "f": "El serrín insoluble queda en el filtro."
+    },
+    "eu": {
+      "q": "Urarekin nahastutako zerrautsa atxiki: zein metodo aukeratuko duzu?",
+      "a": [
+        "Iragazpena",
+        "Dekantazioa",
+        "Destilazioa",
+        "Lurrunketa",
+        "Bereizketa magnetikoa",
+        "Baheketa"
+      ],
+      "f": "Disolbatzen ez den zerrautsa iragazkian geratzen da."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m033",
+    "t": 2,
+    "es": {
+      "q": "Separar dos líquidos inmiscibles de distinta densidad: ¿qué método eliges?",
+      "a": [
+        "Filtración",
+        "Decantación",
+        "Destilación",
+        "Evaporación",
+        "Separación magnética",
+        "Tamizado"
+      ],
+      "f": "Las capas se pueden separar por decantación."
+    },
+    "eu": {
+      "q": "Dentsitate desberdineko bi likido nahastezin bereizi: zein metodo aukeratuko duzu?",
+      "a": [
+        "Iragazpena",
+        "Dekantazioa",
+        "Destilazioa",
+        "Lurrunketa",
+        "Bereizketa magnetikoa",
+        "Baheketa"
+      ],
+      "f": "Geruzak dekantazioz bereiz daitezke."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m034",
+    "t": 2,
+    "es": {
+      "q": "Separar bolas de acero magnético y bolas de plástico del mismo tamaño: ¿qué método eliges?",
+      "a": [
+        "Filtración",
+        "Decantación",
+        "Destilación",
+        "Evaporación",
+        "Separación magnética",
+        "Tamizado"
+      ],
+      "f": "La propiedad útil aquí es el magnetismo."
+    },
+    "eu": {
+      "q": "Tamaina bereko altzairu magnetikozko eta plastikozko bolak bereizi: zein metodo aukeratuko duzu?",
+      "a": [
+        "Iragazpena",
+        "Dekantazioa",
+        "Destilazioa",
+        "Lurrunketa",
+        "Bereizketa magnetikoa",
+        "Baheketa"
+      ],
+      "f": "Hemen propietate erabilgarria magnetismoa da."
+    },
+    "c": 4,
+    "diagram": null
+  },
+  {
+    "id": "m035",
+    "t": 2,
+    "es": {
+      "q": "Separar harina de grumos grandes, ambos secos: ¿qué método eliges?",
+      "a": [
+        "Filtración",
+        "Decantación",
+        "Destilación",
+        "Evaporación",
+        "Separación magnética",
+        "Tamizado"
+      ],
+      "f": "La malla deja pasar los granos pequeños."
+    },
+    "eu": {
+      "q": "Irina eta pikor handiak bereizi, biak lehor: zein metodo aukeratuko duzu?",
+      "a": [
+        "Iragazpena",
+        "Dekantazioa",
+        "Destilazioa",
+        "Lurrunketa",
+        "Bereizketa magnetikoa",
+        "Baheketa"
+      ],
+      "f": "Sareak ale txikiak igarotzen uzten ditu."
+    },
+    "c": 5,
+    "diagram": null
+  },
+  {
+    "id": "m036",
+    "t": 2,
+    "es": {
+      "q": "Recoger agua de una disolución de azúcar sin arrastrar el azúcar: ¿qué método eliges?",
+      "a": [
+        "Filtración",
+        "Decantación",
+        "Destilación",
+        "Evaporación",
+        "Separación magnética",
+        "Tamizado"
+      ],
+      "f": "El vapor de agua se enfría y se recoge como líquido."
+    },
+    "eu": {
+      "q": "Azukre-disoluzio batetik ura bildu, azukrea eraman gabe: zein metodo aukeratuko duzu?",
+      "a": [
+        "Iragazpena",
+        "Dekantazioa",
+        "Destilazioa",
+        "Lurrunketa",
+        "Bereizketa magnetikoa",
+        "Baheketa"
+      ],
+      "f": "Ur-lurruna hoztu eta likido gisa biltzen da."
+    },
+    "c": 2,
+    "diagram": null
+  },
+  {
+    "id": "m037",
+    "t": 3,
+    "es": {
+      "q": "100 g de agua y 5 g de sal disuelta: ¿cuál es el soluto?",
+      "a": [
+        "Sal",
+        "Agua",
+        "Toda la disolución"
+      ],
+      "f": "La sal es el componente minoritario."
+    },
+    "eu": {
+      "q": "100 g ur eta 5 g gatz disolbatu: zein da solutua?",
+      "a": [
+        "Gatza",
+        "Ura",
+        "Disoluzio osoa"
+      ],
+      "f": "Gatza proportzio txikiagoan dago."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m038",
+    "t": 3,
+    "es": {
+      "q": "100 g de agua y 5 g de sal: ¿cuál es el disolvente?",
+      "a": [
+        "Sal",
+        "Agua",
+        "El recipiente"
+      ],
+      "f": "El agua es el componente mayoritario."
+    },
+    "eu": {
+      "q": "100 g ur eta 5 g gatz: zein da disolbatzailea?",
+      "a": [
+        "Gatza",
+        "Ura",
+        "Ontzia"
+      ],
+      "f": "Ura proportzio handiagoan dago."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m039",
+    "t": 3,
+    "es": {
+      "q": "Misma cantidad de agua: A tiene 2 g de sal y B tiene 8 g. ¿Cuál está más concentrada?",
+      "a": [
+        "A",
+        "B",
+        "Igual"
+      ],
+      "f": "B tiene más sal para la misma cantidad de agua."
+    },
+    "eu": {
+      "q": "Ur kantitate bera: A-k 2 g gatz ditu eta B-k 8 g. Zein dago kontzentratuago?",
+      "a": [
+        "A",
+        "B",
+        "Berdin"
+      ],
+      "f": "B-k gatz gehiago du ur kantitate bererako."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m040",
+    "t": 3,
+    "es": {
+      "q": "A: 5 g de sal/100 g de agua. B: 10 g/200 g. Compara.",
+      "a": [
+        "A más concentrada",
+        "B más concentrada",
+        "Igual concentración"
+      ],
+      "f": "Se duplican tanto soluto como disolvente."
+    },
+    "eu": {
+      "q": "A: 5 g gatz/100 g ur. B: 10 g/200 g. Alderatu.",
+      "a": [
+        "A kontzentratuago",
+        "B kontzentratuago",
+        "Kontzentrazio bera"
+      ],
+      "f": "Solutua eta disolbatzailea biak bikoizten dira."
+    },
+    "c": 2,
+    "diagram": null
+  },
+  {
+    "id": "m041",
+    "t": 3,
+    "es": {
+      "q": "Añades agua a una disolución sin perder sal.",
+      "a": [
+        "Se concentra",
+        "Se diluye",
+        "La sal desaparece"
+      ],
+      "f": "Disminuye la proporción de sal."
+    },
+    "eu": {
+      "q": "Ura gehitu diozu disoluzio bati, gatzik galdu gabe.",
+      "a": [
+        "Kontzentratu egiten da",
+        "Diluitu egiten da",
+        "Gatza desagertzen da"
+      ],
+      "f": "Gatzaren proportzioa txikitzen da."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m042",
+    "t": 3,
+    "es": {
+      "q": "Se evapora parte del agua, pero toda la sal sigue disuelta.",
+      "a": [
+        "Se diluye",
+        "Se concentra",
+        "Es una sustancia pura"
+      ],
+      "f": "Queda la misma sal en menos agua."
+    },
+    "eu": {
+      "q": "Uraren zati bat lurruntzen da, baina gatz guztia disolbatuta dago oraindik.",
+      "a": [
+        "Diluitu egiten da",
+        "Kontzentratu egiten da",
+        "Substantzia purua da"
+      ],
+      "f": "Gatz bera ur gutxiagotan geratzen da."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m043",
+    "t": 3,
+    "es": {
+      "q": "Bronce homogéneo: cobre y estaño. Estado de la disolución.",
+      "a": [
+        "Sólida",
+        "Líquida",
+        "Gaseosa"
+      ],
+      "f": "Una aleación homogénea es una disolución sólida."
+    },
+    "eu": {
+      "q": "Brontze homogeneoa: kobrea eta eztainua. Disoluzioaren egoera.",
+      "a": [
+        "Solidoa",
+        "Likidoa",
+        "Gasa"
+      ],
+      "f": "Aleazio homogeneoa disoluzio solidoa da."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m044",
+    "t": 3,
+    "es": {
+      "q": "En el aire limpio, nitrógeno y oxígeno forman una disolución…",
+      "a": [
+        "Sólida",
+        "Líquida",
+        "Gaseosa"
+      ],
+      "f": "Los componentes y la disolución son gases."
+    },
+    "eu": {
+      "q": "Aire garbian, nitrogenoak eta oxigenoak zer disoluzio osatzen dute?",
+      "a": [
+        "Solidoa",
+        "Likidoa",
+        "Gaseosoa"
+      ],
+      "f": "Osagaiak eta disoluzioa gasak dira."
+    },
+    "c": 2,
+    "diagram": null
+  },
+  {
+    "id": "m045",
+    "t": 3,
+    "es": {
+      "q": "CO₂ disuelto en agua, sin burbujas visibles: combinación de estados.",
+      "a": [
+        "Gas en líquido",
+        "Sólido en gas",
+        "Líquido en sólido"
+      ],
+      "f": "El CO₂ es el gas disuelto en agua líquida."
+    },
+    "eu": {
+      "q": "CO₂ uretan disolbatuta, burbuila ikusgarririk gabe: egoeren konbinazioa.",
+      "a": [
+        "Gasa likidoan",
+        "Solidoa gasean",
+        "Likidoa solidoan"
+      ],
+      "f": "CO₂ gasa ur likidoan disolbatuta dago."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m046",
+    "t": 3,
+    "es": {
+      "q": "Una mezcla de 90 g de agua y 10 g de alcohol es uniforme. Estado final.",
+      "a": [
+        "Sólido",
+        "Líquido",
+        "Gas"
+      ],
+      "f": "Se mezclan dos líquidos y la disolución es líquida."
+    },
+    "eu": {
+      "q": "90 g ur eta 10 g alkohol nahastuta, itxura uniformea. Azken egoera.",
+      "a": [
+        "Solidoa",
+        "Likidoa",
+        "Gasa"
+      ],
+      "f": "Bi likido nahasten dira eta disoluzioa likidoa da."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m047",
+    "t": 3,
+    "es": {
+      "q": "Disuelves sal y azúcar en mucha agua. ¿Cuántos solutos puede haber?",
+      "a": [
+        "Solo uno",
+        "Dos",
+        "Ninguno"
+      ],
+      "f": "Una disolución puede contener varios solutos."
+    },
+    "eu": {
+      "q": "Gatza eta azukrea ur askotan disolbatu dituzu. Zenbat solutu egon daitezke?",
+      "a": [
+        "Bat bakarrik",
+        "Bi",
+        "Bat ere ez"
+      ],
+      "f": "Disoluzio batek hainbat solutu izan ditzake."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m048",
+    "t": 3,
+    "es": {
+      "q": "¿Basta saber los gramos de sal para comparar la concentración?",
+      "a": [
+        "Sí, siempre",
+        "No: hace falta relacionarlos con el agua o la disolución",
+        "No hay concentración si no se ve sal"
+      ],
+      "f": "La concentración expresa una proporción."
+    },
+    "eu": {
+      "q": "Nahikoa al da gatz gramoak jakitea kontzentrazioa alderatzeko?",
+      "a": [
+        "Bai, beti",
+        "Ez: urarekin edo disoluzioarekin erlazionatu behar dira",
+        "Ez dago kontzentraziorik gatza ikusten ez bada"
+      ],
+      "f": "Kontzentrazioak proportzio bat adierazten du."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m049",
+    "t": 4,
+    "es": {
+      "q": "Un líquido transparente: ¿puedes asegurar que es puro?",
+      "a": [
+        "Sí",
+        "No, podría ser una disolución",
+        "Solo si es incoloro"
+      ],
+      "f": "El agua salada puede ser transparente y es mezcla."
+    },
+    "eu": {
+      "q": "Likido garden bat: purua dela ziurta dezakezu?",
+      "a": [
+        "Bai",
+        "Ez, disoluzioa izan daiteke",
+        "Koloregabea bada bakarrik"
+      ],
+      "f": "Ur gazia gardena izan daiteke eta nahastea da."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m050",
+    "t": 4,
+    "es": {
+      "q": "Filtras agua salada. ¿Dónde queda la sal disuelta?",
+      "a": [
+        "En el filtro",
+        "Pasa con el agua",
+        "Se convierte en arena"
+      ],
+      "f": "Un filtro corriente no separa la sal disuelta."
+    },
+    "eu": {
+      "q": "Ur gazia iragazi duzu. Non geratzen da disolbatutako gatza?",
+      "a": [
+        "Iragazkian",
+        "Urarekin batera igarotzen da",
+        "Harea bihurtzen da"
+      ],
+      "f": "Iragazki arruntak ez du disolbatutako gatza bereizten."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m051",
+    "t": 4,
+    "es": {
+      "q": "Agua pura: separar H y O requiere…",
+      "a": [
+        "Filtración",
+        "Un proceso químico",
+        "Tamizado"
+      ],
+      "f": "Los elementos están unidos químicamente en H₂O."
+    },
+    "eu": {
+      "q": "Ur puruan H eta O bereizteko…",
+      "a": [
+        "Iragazpena",
+        "Prozesu kimikoa",
+        "Baheketa"
+      ],
+      "f": "Elementuak kimikoki elkartuta daude H₂O-n."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m052",
+    "t": 4,
+    "es": {
+      "q": "Hierro + arena + agua salada: secuencia para recuperar los cuatro.",
+      "a": [
+        "Imán, filtro y destilación",
+        "Solo filtración",
+        "Tamizado y ya está"
+      ],
+      "f": "Imán: hierro; filtro: arena; destilación: recoge agua y deja sal."
+    },
+    "eu": {
+      "q": "Burdina + harea + ur gazia: laurak berreskuratzeko sekuentzia.",
+      "a": [
+        "Imana, iragazkia eta destilazioa",
+        "Iragazpena bakarrik",
+        "Baheketa eta kitto"
+      ],
+      "f": "Imana: burdina; iragazkia: harea; destilazioa: ura bildu eta gatza utzi."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m053",
+    "t": 4,
+    "es": {
+      "q": "O₂ tiene dos átomos por molécula. ¿Por qué es una sustancia simple?",
+      "a": [
+        "Los dos son del mismo elemento",
+        "Todo gas es simple",
+        "El 2 indica dos elementos"
+      ],
+      "f": "Número de átomos y número de elementos son conceptos diferentes."
+    },
+    "eu": {
+      "q": "O₂-k bi atomo ditu molekulako. Zergatik da substantzia bakuna?",
+      "a": [
+        "Biak elementu berekoak dira",
+        "Gas guztiak bakunak dira",
+        "2 zenbakiak bi elementu adierazten ditu"
+      ],
+      "f": "Atomo kopurua eta elementu kopurua desberdinak dira."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m054",
+    "t": 4,
+    "es": {
+      "q": "Una mezcla se separa por procesos físicos porque…",
+      "a": [
+        "Se crean elementos",
+        "Se recuperan componentes sin crear sustancias nuevas",
+        "Toda mezcla es líquida"
+      ],
+      "f": "Separar componentes no es descomponer un compuesto."
+    },
+    "eu": {
+      "q": "Nahaste bat prozesu fisikoz bereizten da, zeren…",
+      "a": [
+        "Elementuak sortzen dira",
+        "Osagaiak berreskuratzen dira substantzia berririk sortu gabe",
+        "Nahaste guztiak likidoak dira"
+      ],
+      "f": "Osagaiak bereiztea ez da konposatu bat deskonposatzea."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m055",
+    "t": 4,
+    "es": {
+      "q": "El hielo se derrite. ¿Cambia la sustancia?",
+      "a": [
+        "Sí, aparece un elemento",
+        "No, sigue siendo H₂O",
+        "Sí, se crea oxígeno"
+      ],
+      "f": "La fusión es un cambio físico."
+    },
+    "eu": {
+      "q": "Izotza urtu da. Substantzia aldatzen al da?",
+      "a": [
+        "Bai, elementu bat agertzen da",
+        "Ez, H₂O izaten jarraitzen du",
+        "Bai, oxigenoa sortzen da"
+      ],
+      "f": "Urtzea aldaketa fisikoa da."
+    },
+    "c": 1,
+    "diagram": null
+  },
+  {
+    "id": "m056",
+    "t": 4,
+    "es": {
+      "q": "El hierro se oxida. ¿Qué indica que el cambio es químico?",
+      "a": [
+        "Se forman óxidos nuevos",
+        "Solo cambia de forma",
+        "Se separa con un filtro"
+      ],
+      "f": "Aparecen sustancias distintas del hierro inicial."
+    },
+    "eu": {
+      "q": "Burdina herdoildu da. Zerk erakusten du aldaketa kimikoa dela?",
+      "a": [
+        "Oxido berriak sortzen dira",
+        "Forma bakarrik aldatzen da",
+        "Iragazki batez bereizten da"
+      ],
+      "f": "Hasierako burdinaz bestelako substantziak sortzen dira."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m057",
+    "t": 4,
+    "es": {
+      "q": "Fe y Al son…, mientras O y N son…",
+      "a": [
+        "Metales; no metales",
+        "No metales; metales",
+        "Todos gases nobles"
+      ],
+      "f": "Fe: hierro, Al: aluminio, O: oxígeno y N: nitrógeno."
+    },
+    "eu": {
+      "q": "Fe eta Al … dira; O eta N, berriz, …",
+      "a": [
+        "Metalak; ez-metalak",
+        "Ez-metalak; metalak",
+        "Denak gas nobleak"
+      ],
+      "f": "Fe: burdina, Al: aluminioa, O: oxigenoa eta N: nitrogenoa."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m058",
+    "t": 4,
+    "es": {
+      "q": "Una sustancia pura se caracteriza por…",
+      "a": [
+        "Composición fija",
+        "Color transparente",
+        "Ser siempre sólida"
+      ],
+      "f": "No se identifica una sustancia pura solo por el aspecto."
+    },
+    "eu": {
+      "q": "Substantzia puru baten ezaugarria…",
+      "a": [
+        "Konposizio finkoa",
+        "Kolore gardena",
+        "Beti solidoa izatea"
+      ],
+      "f": "Itxura bakarrik ez da nahikoa substantzia purua identifikatzeko."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m059",
+    "t": 4,
+    "es": {
+      "q": "En un embudo hay agua abajo y aceite arriba. La capa inferior…",
+      "a": [
+        "Tiene mayor densidad",
+        "Tiene menor densidad",
+        "Es siempre un sólido"
+      ],
+      "f": "Para estos líquidos separados, el más denso queda debajo."
+    },
+    "eu": {
+      "q": "Inbutuan ura behean eta olioa goian daude. Beheko geruzak…",
+      "a": [
+        "Dentsitate handiagoa du",
+        "Dentsitate txikiagoa du",
+        "Beti solidoa da"
+      ],
+      "f": "Bereizitako likido hauetan, dentsoena behean geratzen da."
+    },
+    "c": 0,
+    "diagram": null
+  },
+  {
+    "id": "m060",
+    "t": 4,
+    "es": {
+      "q": "Bronce y H₂O son uniformes. ¿Cuál es la diferencia?",
+      "a": [
+        "Bronce: mezcla; H₂O puro: compuesto",
+        "Ambos elementos",
+        "H₂O puro: mezcla; bronce: elemento"
+      ],
+      "f": "El bronce puede variar su composición; el agua pura tiene fórmula fija."
+    },
+    "eu": {
+      "q": "Brontzea eta H₂O uniformeak dira. Zein da aldea?",
+      "a": [
+        "Brontzea: nahastea; H₂O purua: konposatua",
+        "Biak elementuak",
+        "H₂O purua: nahastea; brontzea: elementua"
+      ],
+      "f": "Brontzearen konposizioa alda daiteke; ur puruak formula finkoa du."
+    },
+    "c": 0,
+    "diagram": null
+  }
+]

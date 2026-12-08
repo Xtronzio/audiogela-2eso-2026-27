@@ -1,0 +1,5 @@
+import assert from 'node:assert/strict';import fs from 'node:fs';import {selectQuestions,shuffle,grade} from './core.mjs';
+const b=JSON.parse(fs.readFileSync(new URL('./bank.json',import.meta.url)));assert.equal(b.length,60);assert.equal(new Set(b.map(q=>q.id)).size,60);
+for(const q of b){for(const l of ['es','eu']){assert(q[l].q&&q[l].f);assert(q.c>=0&&q.c<q[l].a.length);assert.equal(new Set(q[l].a).size,q[l].a.length)}assert.equal(q.es.a.length,q.eu.a.length)}
+for(let run=0;run<30;run++){for(const m of ['practice','exam']){const a=selectQuestions(b,'all',m);assert.equal(a.length,m==='exam'?25:20);assert.equal(new Set(a.map(q=>q.id)).size,a.length);for(let t=0;t<5;t++)assert.equal(a.filter(q=>q.t===t).length,m==='exam'?5:4)}for(let t=0;t<5;t++){const a=selectQuestions(b,String(t),'practice');assert.equal(a.length,12);assert(a.every(q=>q.t===t))}}
+assert.equal(grade([]),0);assert.equal(grade([{ok:true},{ok:false}]),5);assert.equal(shuffle(b).length,60);console.log('Banco bilingüe, respuestas, selección equilibrada, aleatorización y notas: OK');
